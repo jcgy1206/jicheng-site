@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北京吉呈光影文化传媒有限公司 | 品牌策划·视觉设计·传媒运营</title>
+    <meta name="description" content="北京吉呈光影文化传媒，专注品牌策划、视觉设计与传媒运营，用光影赋能品牌价值。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans SC', sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1558655146-d09347e0b7a8?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; }
+        .case-card:hover img { transform: scale(1.05); }
+        .fade-in { animation: fadeIn 1s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-gray-900 text-white antialiased">
+
+    <!-- 导航栏 -->
+    <nav class="fixed w-full z-50 bg-gray-900/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-widest text-[#d4a853]">吉呈光影</div>
+            <div class="hidden md:flex space-x-8 text-sm tracking-wide">
+                <a href="#home" class="hover:text-[#d4a853] transition">首页</a>
+                <a href="#services" class="hover:text-[#d4a853] transition">服务领域</a>
+                <a href="#cases" class="hover:text-[#d4a853] transition">精选案例</a>
+                <a href="#about" class="hover:text-[#d4a853] transition">关于我们</a>
+                <a href="#contact" class="hover:text-[#d4a853] transition">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero区域 -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center px-4 fade-in">
+        <div class="max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">以光影重塑品牌<br><span class="text-[#d4a853]">让价值被看见</span></h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 font-light">品牌策划 · 视觉设计 · 传媒运营 · 全案服务</p>
+            <a href="#contact" class="inline-block border border-[#d4a853] text-[#d4a853] px-8 py-3 hover:bg-[#d4a853] hover:text-black transition duration-300 tracking-widest">预约咨询</a>
+        </div>
+    </section>
+
+    <!-- 服务领域 -->
+    <section id="services" class="py-24 max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-16 text-center">服务领域 <span class="block w-12 h-1 bg-[#d4a853] mx-auto mt-4"></span></h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-8 border border-gray-800 hover:border-[#d4a853] transition group">
+                <div class="text-[#d4a853] text-4xl mb-4">✦</div>
+                <h3 class="text-xl font-bold mb-3 group-hover:text-[#d4a853] transition">品牌策划</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">品牌定位 / 文化梳理 / 命名体系 / 传播策略 / 全案咨询</p>
+            </div>
+            <div class="p-8 border border-gray-800 hover:border-[#d4a853] transition group">
+                <div class="text-[#d4a853] text-4xl mb-4">◈</div>
+                <h3 class="text-xl font-bold mb-3 group-hover:text-[#d4a853] transition">视觉设计</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">LOGO/VI系统 / 包装设计 / 画册物料 / 空间导视 / 数字视觉</p>
+            </div>
+            <div class="p-8 border border-gray-800 hover:border-[#d4a853] transition group">
+                <div class="text-[#d4a853] text-4xl mb-4">◎</div>
+                <h3 class="text-xl font-bold mb-3 group-hover:text-[#d4a853] transition">传媒运营</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">新媒体代运营 / 短视频制作 / 内容营销 / 活动策划 / 舆情管理</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精选案例 -->
+    <section id="cases" class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-16 text-center">精选案例 <span class="block w-12 h-1 bg-[#d4a853] mx-auto mt-4"></span></h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 案例占位图，请替换为真实作品 -->
+                <div class="case-card overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=600&q=80" alt="品牌案例" class="w-full h-64 object-cover transition duration-500">
+                    <div class="p-4"><h4 class="font-bold">某科技集团品牌升级</h4><p class="text-xs text-gray-500 mt-1">品牌策划 / VI设计</p></div>
+                </div>
+                <div class="case-card overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="设计案例" class="w-full h-64 object-cover transition duration-500">
+                    <div class="p-4"><h4 class="font-bold">文创产品包装设计</h4><p class="text-xs text-gray-500 mt-1">视觉设计 / 包装</p></div>
+                </div>
+                <div class="case-card overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="传媒案例" class="w-full h-64 object-cover transition duration-500">
+                    <div class="p-4"><h4 class="font-bold">年度新媒体运营全案</h4><p class="text-xs text-gray-500 mt-1">传媒运营 / 内容</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-24 max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-8">关于吉呈光影</h2>
+        <p class="text-gray-400 leading-loose text-lg">
+            北京吉呈光影文化传媒有限公司，立足首都，辐射全国。我们是一支由资深策划人、设计师与传媒人组成的创意团队，坚信“好品牌是策划出来的，好形象是设计出来的，好口碑是运营出来的”。从策略到落地，从视觉到传播，我们为客户提供一站式品牌解决方案，让每一束光影都承载商业价值。
+        </p>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-24 bg-gray-800">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8">开启合作</h2>
+            <p class="text-gray-400 mb-10">无论您是初创品牌还是成熟企业，我们都期待与您对话</p>
+            <div class="space-y-4 text-lg">
+                <p>📍 北京市[请补充具体地址]</p>
+                <p>📞 [请补充联系电话]</p>
+                <p>✉️ [请补充邮箱地址]</p>
+            </div>
+            <div class="mt-10 text-xs text-gray-600">
+                © 2024 北京吉呈光影文化传媒有限公司 版权所有
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
